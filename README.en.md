@@ -15,13 +15,17 @@ Lawyer and developer of systems, automations and AI agents · Imperatriz, Brazil
 
 ## 🧰 Stack
 
-**Languages:** TypeScript, JavaScript, Python, SQL
+**Languages:** TypeScript, JavaScript, Python, SQL<br>
+![Languages](https://skillicons.dev/icons?i=ts,js,py)
 
-**Frameworks:** React, Next.js, NestJS, Node.js (Express and Fastify), Tailwind CSS
+**Frameworks:** React, Next.js, NestJS, Node.js (Express and Fastify), Tailwind CSS<br>
+![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,tailwind)
 
-**Databases:** PostgreSQL, Supabase, Prisma, Redis, SQLite
+**Databases:** PostgreSQL, Supabase, Prisma, Redis, SQLite<br>
+![Databases](https://skillicons.dev/icons?i=postgres,supabase,prisma,redis)
 
-**Infrastructure:** Docker Swarm, Traefik, Linux
+**Infrastructure:** Docker Swarm, Traefik, Linux<br>
+![Infrastructure](https://skillicons.dev/icons?i=docker,linux)
 
 **Automation and AI:** n8n, Claude API and Claude Code, OpenAI API, WhatsApp (Evolution API and Baileys), Instagram Graph API, Telegram
 

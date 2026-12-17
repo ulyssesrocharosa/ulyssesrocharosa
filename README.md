@@ -15,13 +15,17 @@ Advogado e desenvolvedor de sistemas, automações e agentes de IA · Imperatriz
 
 ## 🧰 Stack
 
-**Linguagens:** TypeScript, JavaScript, Python, SQL
+**Linguagens:** TypeScript, JavaScript, Python, SQL<br>
+![Linguagens](https://skillicons.dev/icons?i=ts,js,py)
 
-**Frameworks:** React, Next.js, NestJS, Node.js (Express e Fastify), Tailwind CSS
+**Frameworks:** React, Next.js, NestJS, Node.js (Express e Fastify), Tailwind CSS<br>
+![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,tailwind)
 
-**Bancos:** PostgreSQL, Supabase, Prisma, Redis, SQLite
+**Bancos:** PostgreSQL, Supabase, Prisma, Redis, SQLite<br>
+![Bancos](https://skillicons.dev/icons?i=postgres,supabase,prisma,redis)
 
-**Infraestrutura:** Docker Swarm, Traefik, Linux
+**Infraestrutura:** Docker Swarm, Traefik, Linux<br>
+![Infraestrutura](https://skillicons.dev/icons?i=docker,linux)
 
 **Automação e IA:** n8n, Claude API e Claude Code, OpenAI API, WhatsApp (Evolution API e Baileys), Instagram Graph API, Telegram
 
