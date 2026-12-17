@@ -4,6 +4,8 @@
 
 Lawyer and developer of systems, automations and AI agents · Imperatriz, Brazil
 
+![Systems, automations and AI agents](https://readme-typing-svg.demolab.com/?lines=Systems%2C+automations+and+AI+agents;Law+%2B+code;TypeScript%2C+Python+and+n8n&font=Fira+Code&color=58A6FF&center=true&vCenter=true&width=520)
+
 ## 👋 About
 
 - I'm a lawyer and Director of Operations at Curso Mege, where I lead AI and automation.

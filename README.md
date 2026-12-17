@@ -4,6 +4,8 @@
 
 Advogado e desenvolvedor de sistemas, automações e agentes de IA · Imperatriz/MA
 
+![Sistemas, automações e agentes de IA](https://readme-typing-svg.demolab.com/?lines=Sistemas%2C+automa%C3%A7%C3%B5es+e+agentes+de+IA;Direito+%2B+c%C3%B3digo;TypeScript%2C+Python+e+n8n&font=Fira+Code&color=58A6FF&center=true&vCenter=true&width=520)
+
 ## 👋 Sobre
 
 - Sou advogado e Diretor de Operações do Curso Mege, onde cuido de IA e automação.
