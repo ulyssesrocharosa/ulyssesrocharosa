@@ -59,6 +59,8 @@ Watches the gazettes of courts, prosecutors' offices and public defenders' offic
 - Email: [ulyssesrosa.mege@gmail.com](mailto:ulyssesrosa.mege@gmail.com)
 - Instagram: [@ulyssesrrosa](https://instagram.com/ulyssesrrosa)
 
+![Snake eating the contribution graph](https://raw.githubusercontent.com/ulyssesrocharosa/ulyssesrocharosa/output/snake.svg)
+
 <!--
 ACTIVITY WIDGETS: off on purpose. See the note in README.md.
 Uncomment ONE line at a time and check it in a private window before the next.
@@ -69,5 +71,4 @@ Uncomment ONE line at a time and check it in a private window before the next.
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ulyssesrocharosa&layout=compact&theme=dark&hide=html)
 ![Streak](https://streak-stats.demolab.com/?user=ulyssesrocharosa&theme=dark)
 ![Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ulyssesrocharosa&theme=github-compact)
-![Snake](https://raw.githubusercontent.com/ulyssesrocharosa/ulyssesrocharosa/output/snake.svg)
 -->

@@ -59,6 +59,8 @@ Vigia diários de tribunais, Ministérios Públicos e Defensorias e avisa no Tel
 - E-mail: [ulyssesrosa.mege@gmail.com](mailto:ulyssesrosa.mege@gmail.com)
 - Instagram: [@ulyssesrrosa](https://instagram.com/ulyssesrrosa)
 
+![Cobrinha comendo o gráfico de contribuições](https://raw.githubusercontent.com/ulyssesrocharosa/ulyssesrocharosa/output/snake.svg)
+
 <!--
 WIDGETS DE ATIVIDADE: desligados de propósito.
 Em 17/12/2026 o GitHub mostrava 26 contribuições desde 2024, 19 commits no último ano,
@@ -72,9 +74,6 @@ Tire o comentário de UMA linha por vez e confira numa aba anônima antes da pr�
 ![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=ulyssesrocharosa&layout=compact&theme=dark&hide=html)
 ![Sequência](https://streak-stats.demolab.com/?user=ulyssesrocharosa&theme=dark)
 ![Atividade](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ulyssesrocharosa&theme=github-compact)
-
-Cobrinha: só depois que a Action .github/workflows/snake.yml rodar a primeira vez.
-![Cobrinha](https://raw.githubusercontent.com/ulyssesrocharosa/ulyssesrocharosa/output/snake.svg)
 
 Troféus (github-profile-trophy): sem servidor público, HTTP 402 em 17/12/2026. Só com deploy próprio na Vercel.
 -->
